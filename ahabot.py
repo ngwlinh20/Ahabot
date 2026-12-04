@@ -1,6 +1,5 @@
 #Bài tập lớn: Trí tuệ nhân tạo trong kinh doanh
 #Aha Chatbot
-from tkinter.filedialog import test
 import os, sys, re, csv, json, time, math, random, unicodedata, threading, datetime, argparse
 import urllib.request, urllib.parse
 from collections import Counter, defaultdict
